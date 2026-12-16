@@ -15,7 +15,7 @@ học phần Lập trình Web qua 9 buổi học.
 2. Khởi động Apache và MySQL.
 3. Đưa thư mục project vào htdocs.
 4. Mở trình duyệt.
-5. Truy cập http://localhost/ten-project/
+5. Truy cập http://localhost/lap-trinh-web-b1/
 
 ## 4. Cấu trúc thư mục
 - Buoi1
