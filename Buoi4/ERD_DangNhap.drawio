@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-29T10:15:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="erd-login-01" name="ERD Dang nhap">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="users" value="&lt;div style=&quot;font-size:16px;font-weight:bold;text-align:center;color:#ffffff;background:#245B91;padding:10px;&quot;&gt;USERS&lt;/div&gt;&lt;div style=&quot;padding:10px;font-size:13px;line-height:1.8;&quot;&gt;&lt;b&gt;PK&lt;/b&gt; &amp;nbsp; id : INT&lt;br/&gt;email : VARCHAR(191) &lt;i&gt;UNIQUE&lt;/i&gt;&lt;br/&gt;password_hash : VARCHAR(255)&lt;br/&gt;full_name : VARCHAR(100)&lt;br/&gt;role : VARCHAR(20)&lt;br/&gt;status : VARCHAR(20)&lt;br/&gt;created_at : DATETIME&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#245B91;strokeWidth=2;align=left;verticalAlign=top;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="180" width="350" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="logs" value="&lt;div style=&quot;font-size:16px;font-weight:bold;text-align:center;color:#ffffff;background:#24734B;padding:10px;&quot;&gt;LOGIN_LOGS&lt;/div&gt;&lt;div style=&quot;padding:10px;font-size:13px;line-height:1.8;&quot;&gt;&lt;b&gt;PK&lt;/b&gt; &amp;nbsp; id : INT&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; &amp;nbsp; user_id : INT &lt;i&gt;NULL&lt;/i&gt;&lt;br/&gt;email_attempted : VARCHAR(191)&lt;br/&gt;login_status : VARCHAR(20)&lt;br/&gt;failure_reason : VARCHAR(100)&lt;br/&gt;ip_address : VARCHAR(45)&lt;br/&gt;login_at : DATETIME&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#24734B;strokeWidth=2;align=left;verticalAlign=top;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="630" y="180" width="350" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;strokeWidth=2;strokeColor=#555555;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="users" target="logs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" value="ERD CÁ NHÂN – CHỨC NĂNG ĐĂNG NHẬP" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#1F2937;" vertex="1" parent="1">
+          <mxGeometry x="120" y="70" width="860" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="Một người dùng có thể có nhiều bản ghi lịch sử đăng nhập. user_id cho phép NULL khi email nhập vào không tồn tại." style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="120" y="540" width="860" height="55" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
